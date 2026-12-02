@@ -2,7 +2,7 @@
 const profile = {
   name: "Siddarth Srinivasan",
   intro: "I build and support real-time investment data pipelines. My work also spans cloud recovery and applied machine learning.",
-  photo: "./headshot.jpg",
+  photo: "./portrait.jpg",
   bio: "",
   resume: "",
   skills: [
