@@ -95,7 +95,7 @@ const profile = {
   ],
   experience: [
     {
-      title: "The Vanguard Group",
+      title: "The Vanguard Group · Data Engineer",
       date: "Aug 2023 to present",
       bullets: [
         "Built cloud data pipelines and applied machine learning to investment data.",
