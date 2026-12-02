@@ -139,13 +139,21 @@ for (const project of profile.projects) {
 
 for (const job of profile.experience) {
   const entry = document.createElement("article");
-  entry.append(element("h4", job.title), element("p", job.date, "case-context"), element("p", job.description));
+  entry.append(element("h4", job.title), element("p", job.date, "case-context"));
+  if (job.bullets?.length) {
+    entry.append(renderList(job.bullets, "credentials-list"));
+  } else if (job.description) {
+    entry.append(element("p", job.description));
+  }
   byId("experience").append(entry);
 }
 for (const entry of profile.education) {
   const row = document.createElement("p");
   row.append(element("strong", entry.title), document.createElement("br"), entry.description);
   byId("education").append(row);
+  if (entry.bullets?.length) {
+    byId("education").append(renderList(entry.bullets, "credentials-list"));
+  }
 }
 byId("certifications").append(renderList(profile.certifications, "credentials-list"));
 byId("accomplishments").append(renderList(profile.accomplishments, "credentials-list"));

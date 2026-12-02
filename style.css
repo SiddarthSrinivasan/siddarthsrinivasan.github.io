@@ -105,6 +105,7 @@ h4 { font-size: 1.05rem; }
 .experience-list .case-context { margin-block: .35rem .5rem; }
 .experience-list p, .credentials p { margin-block: .55rem 0; }
 .credentials-list { padding-inline-start: 1.25rem; margin-block: .55rem 0; }
+.experience-list .credentials-list li + li { margin-top: .4rem; }
 .about { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 1rem 2rem; align-items: baseline; }
 .about .section-heading, .about p:first-child { margin: 0; }
 .about p { max-width: 42rem; }

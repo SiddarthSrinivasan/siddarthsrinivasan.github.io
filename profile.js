@@ -94,9 +94,32 @@ const profile = {
     },
   ],
   experience: [
-    { title: "The Vanguard Group", date: "Aug 2023 to present", description: "Built cloud data pipelines, applied machine learning to investment data, and developed an observability architecture using Lambda and OpenTelemetry." },
-    { title: "The Vanguard Group · Software Engineer Intern", date: "May to Jul 2022", description: "Automated two mainframe processes with UiPath, cutting processing time by 92% and saving 100+ hours annually." },
-    { title: "Temple University · Database Administrator", date: "Aug 2020 to May 2023", description: "Performed Oracle ETL and wrote Bash scripts for Apache Tomcat upgrades and production health checks." },
+    {
+      title: "The Vanguard Group",
+      date: "Aug 2023 to present",
+      bullets: [
+        "Built cloud data pipelines and applied machine learning to investment data.",
+        "Built an observability architecture with AWS Lambda and OpenTelemetry to improve logging and trace visibility.",
+        "Facilitated daily stand-ups and streamlined Scrum practices to improve project planning and team coordination.",
+      ],
+    },
+    {
+      title: "The Vanguard Group · Software Engineer Intern",
+      date: "May to Jul 2022",
+      bullets: [
+        "Automated two mainframe processes with UiPath, cutting processing time by 92% and saving 100+ hours annually.",
+        "Used Agile practices to support team discussions, decision-making, and conflict resolution.",
+      ],
+    },
+    {
+      title: "Temple University · Database Administrator",
+      date: "Aug 2020 to May 2023",
+      bullets: [
+        "Performed ETL on Oracle databases and wrote complex queries in SQL Developer.",
+        "Automated Apache Tomcat upgrades and production health checks with Bash.",
+        "Updated HTML on client-facing department pages to keep information current.",
+      ],
+    },
   ],
   accomplishments: [
     "Mentored 50+ program peers and 75 interns on professional growth and collaboration.",
@@ -106,7 +129,13 @@ const profile = {
     "Site Reliability Engineering Level 1",
   ],
   education: [
-    { title: "Temple University", description: "B.S. in Data Science · Certificate in Management Information Systems · May 2023" },
+    {
+      title: "Temple University",
+      description: "B.S. in Data Science · Certificate in Management Information Systems · May 2023",
+      bullets: [
+        "Selected coursework includes Database Systems, Data Structures, Machine Learning, Mathematical Statistics, and Probability Theory.",
+      ],
+    },
   ],
   about: "My background includes database administration at Temple University and building data pipelines, cloud recovery systems, and applied AI projects at The Vanguard Group.",
   contact: [
