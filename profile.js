@@ -122,7 +122,9 @@ const profile = {
     },
   ],
   accomplishments: [
+    "Technology Leadership Program 2023 Cadre",
     "Mentored 50+ program peers and 75 interns on professional growth and collaboration.",
+    "Delivered professional presentations to leadership program members and interns.",
   ],
   certifications: [
     "AWS Certified Cloud Practitioner",
