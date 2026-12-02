@@ -1,7 +1,7 @@
 // Add your personal excerpt to bio. Blank lines create separate paragraphs.
 const profile = {
   name: "Siddarth Srinivasan",
-  intro: "Hi! I build data systems for investment teams, from real-time pipelines and cloud recovery to machine learning for anomaly detection. I’m excited to keep learning and take on new engineering challenges.",
+  intro: "Hi, welcome to my website! I build data systems for investment teams, from real-time pipelines and cloud recovery to machine learning for anomaly detection. I’m excited to keep learning and take on new engineering challenges.",
   photo: "./portrait.jpg",
   bio: "",
   resume: "",
