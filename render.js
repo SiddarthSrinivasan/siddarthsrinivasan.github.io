@@ -196,7 +196,7 @@ byId("accomplishments").append(renderList(profile.accomplishments, "credentials-
 
 for (const entry of profile.contact) {
   const link = element("a", entry.label, "secondary");
-  if (setLink(link, entry.url, ["http:", "https:", "mailto:"])) {
+  if (setLink(link, entry.url, ["http:", "https:", "mailto:", "tel:"])) {
     byId("contact-links").append(link);
     byId("contact").hidden = false;
     document.querySelector('nav a[href="#contact"]').hidden = false;

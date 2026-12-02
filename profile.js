@@ -167,6 +167,8 @@ Outside of my professional experience, I am an aspiring coffee enthusiast, love 
   ],
   about: "My background includes database administration at Temple University and building data pipelines, cloud recovery systems, and applied AI projects at The Vanguard Group.",
   contact: [
+    { label: "(484) 716-2619", url: "tel:+14847162619" },
+    { label: "Siddarth0514@gmail.com", url: "mailto:Siddarth0514@gmail.com" },
     { label: "LinkedIn", url: "https://www.linkedin.com/in/siddarth-g-srinivasan/" },
   ],
 };
