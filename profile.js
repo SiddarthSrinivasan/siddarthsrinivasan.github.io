@@ -92,6 +92,15 @@ const profile = {
       technologies: ["React", "Amazon S3", "HTML", "CSS"],
       languages: ["Python", "JavaScript"],
     },
+    {
+      id: "uipath",
+      icon: "flow",
+      title: "Mainframe Automation with UiPath",
+      context: "The Vanguard Group · Internship",
+      description: "Automated two mainframe business processes with UiPath to reduce processing time and manual work.",
+      technologies: ["UiPath"],
+      result: "92% less processing time · 100+ hours saved annually",
+    },
   ],
   experience: [
     {
