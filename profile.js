@@ -12,7 +12,7 @@ const profile = {
   bio: `My name is Siddarth and I’m from the greater Philadelphia area. I started my career as a Database Administrator at Temple while earning my degree in Data Science. I graduated in 2023 and joined Vanguard as a Software Engineer in the Technology Leadership Rotational Program where I got experience in 3 different roles involving investment-related data systems.
 
 Outside of my professional experience, I am an aspiring coffee enthusiast, love to travel, and am a huge foodie. I also recently picked up DJing as a hobby!`,
-  resume: "",
+  resume: "./siddarth-srinivasan-resume.pdf",
   skills: [
     {
       title: "Data engineering",
