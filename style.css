@@ -108,6 +108,32 @@ h4 { font-size: 1.05rem; }
 .experience-list .case-context { margin-block: .35rem .5rem; }
 .experience-list p, .credentials p { margin-block: .55rem 0; }
 .credentials-list { padding-inline-start: 1.25rem; margin-block: .55rem 0; }
+.background-identity {
+  display: flex;
+  align-items: center;
+  gap: clamp(.65rem, 2vw, .95rem);
+}
+.background-identity > div:last-child { min-width: 0; }
+.background-identity p { margin: .3rem 0 0; }
+#education .background-identity { margin-top: .85rem; }
+.organization-logo {
+  flex: 0 0 clamp(3.8rem, 10vw, 5.25rem);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  place-items: center;
+  min-height: 2.8rem;
+  padding: .45rem;
+  border: 1px solid var(--line);
+  border-radius: .35rem;
+  background: #fff;
+}
+.organization-logo img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 1.9rem;
+}
 .experience-list .credentials-list li + li { margin-top: .4rem; }
 .contact-layout { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1.15rem; }
 .contact-layout .section-heading, .about-content p:first-child { margin: 0; }

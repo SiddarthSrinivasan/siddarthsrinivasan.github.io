@@ -119,9 +119,14 @@ Outside of my professional experience, I am an aspiring coffee enthusiast, love 
       result: "92% less processing time · 100+ hours saved annually",
     },
   ],
+  organizationLogos: {
+    temple: { src: "./images/organizations/temple.svg", width: 84, height: 95 },
+    vanguard: { src: "./images/organizations/vanguard.svg", width: 127, height: 27 },
+  },
   experience: [
     {
       title: "The Vanguard Group · Data Engineer",
+      logo: "vanguard",
       date: "Aug 2023 to present",
       bullets: [
         "Built cloud data pipelines and applied machine learning to investment data.",
@@ -131,6 +136,7 @@ Outside of my professional experience, I am an aspiring coffee enthusiast, love 
     },
     {
       title: "The Vanguard Group · Software Engineer Intern",
+      logo: "vanguard",
       date: "May to Jul 2022",
       bullets: [
         "Automated two mainframe processes with UiPath, cutting processing time by 92% and saving 100+ hours annually.",
@@ -139,6 +145,7 @@ Outside of my professional experience, I am an aspiring coffee enthusiast, love 
     },
     {
       title: "Temple University · Database Administrator",
+      logo: "temple",
       date: "Aug 2020 to May 2023",
       bullets: [
         "Performed ETL on Oracle databases and wrote complex queries in SQL Developer.",
@@ -159,6 +166,7 @@ Outside of my professional experience, I am an aspiring coffee enthusiast, love 
   education: [
     {
       title: "Temple University",
+      logo: "temple",
       description: "B.S. in Data Science · Certificate in Management Information Systems · May 2023",
       bullets: [
         "Selected coursework includes Database Systems, Data Structures, Machine Learning, Mathematical Statistics, and Probability Theory.",
