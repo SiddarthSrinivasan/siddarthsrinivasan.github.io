@@ -99,6 +99,7 @@ const profile = {
       context: "The Vanguard Group · Internship",
       description: "Automated two mainframe business processes with UiPath to reduce processing time and manual work.",
       technologies: ["UiPath"],
+      languages: ["C#"],
       result: "92% less processing time · 100+ hours saved annually",
     },
   ],
