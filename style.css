@@ -314,6 +314,54 @@ h4 { font-size: 1.05rem; }
   object-fit: cover;
   object-position: 57% center;
 }
+.architecture-panel {
+  display: grid;
+  align-content: center;
+  gap: 1rem;
+  padding: clamp(.85rem, 2vw, 1.45rem);
+  border: 1px solid var(--line);
+  border-radius: .35rem;
+  background-color: #131d32;
+  background-image: radial-gradient(#7d99d324 1px, transparent 1px);
+  background-size: 15px 15px;
+}
+.architecture-panel h4 {
+  color: var(--accent);
+  font: 650 .875rem/1.45 var(--mono);
+  letter-spacing: .07em;
+  text-transform: uppercase;
+}
+.architecture-services {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .5rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.architecture-services li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: .5rem;
+  padding: .65rem .2rem;
+  border: 1px solid var(--line);
+  border-radius: .3rem;
+  background: var(--panel);
+  color: var(--ink);
+  text-align: center;
+  font-size: .875rem;
+  line-height: 1.3;
+}
+.architecture-services img {
+  display: block;
+  width: min(100%, 2.5rem);
+  height: auto;
+}
+@media (max-width: 24rem) {
+  .architecture-services { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 @media (max-width: 62rem) {
   .projects > .card:not(.featured) { flex-basis: calc((100% - var(--card-gap)) / 2); }
 }

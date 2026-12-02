@@ -52,7 +52,14 @@ Outside of my professional experience, I am an aspiring coffee enthusiast, love 
       title: "Real Time Investment Data Pipeline",
       context: "The Vanguard Group",
       featured: true,
-      image: { src: "./images/fiber-optic-detail.jpg", width: 1200, height: 800 },
+      architectureIcons: [
+        { name: "Amazon Kinesis", file: "kinesis" },
+        { name: "AWS Lambda", file: "lambda" },
+        { name: "AWS Glue", file: "glue" },
+        { name: "Amazon S3", file: "s3" },
+        { name: "Amazon DynamoDB", file: "dynamodb" },
+        { name: "AWS AppSync", file: "appsync" },
+      ],
       description: "Built and supported critical pipelines that deliver investment data to portfolio managers for trading decisions.",
       technologies: [
         "AWS Lambda", "Amazon SNS", "Amazon SQS", "Amazon S3", "AWS AppSync",

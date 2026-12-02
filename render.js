@@ -152,7 +152,19 @@ for (const project of profile.projects) {
   const link = element("a", project.linkLabel || "View project");
   if (setLink(link, project.url)) content.append(link);
   card.append(content);
-  if (project.image) {
+  if (project.architectureIcons?.length) {
+    const panel = element("div", "", "architecture-panel");
+    const services = element("ul", "", "architecture-services");
+    for (const { name, file } of project.architectureIcons) {
+      const service = document.createElement("li");
+      const symbol = portfolioImage({ src: "./images/aws/" + file + ".svg", width: 64, height: 64 });
+      service.append(symbol, element("span", name));
+      services.append(service);
+    }
+    panel.append(element("h4", "AWS services"), services);
+    card.classList.add("has-visual");
+    card.append(panel);
+  } else if (project.image) {
     const visual = element("div", "", "project-visual");
     visual.append(portfolioImage(project.image));
     card.classList.add("has-visual");
