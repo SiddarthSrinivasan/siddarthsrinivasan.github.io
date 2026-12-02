@@ -121,7 +121,7 @@ Outside of my professional experience, I am an aspiring coffee enthusiast, love 
   ],
   organizationLogos: {
     temple: { src: "./images/organizations/temple.svg", width: 84, height: 95 },
-    vanguard: { src: "./images/organizations/vanguard.svg", width: 127, height: 27 },
+    vanguard: { src: "./images/organizations/vanguard-v.svg", width: 22, height: 22 },
   },
   experience: [
     {
