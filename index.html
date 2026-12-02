@@ -17,8 +17,8 @@
     <a href="#skills">Skills</a><a href="#work">Projects</a><a href="#background">Background</a><a href="#about">About</a><a href="#contact" hidden>Contact</a>
   </nav>
 </header>
-<main id="main" class="wrap">
-  <section class="hero" aria-labelledby="name">
+<main id="main">
+  <section class="hero wrap" aria-labelledby="name">
     <div class="intro">
       <p class="label role">Data Engineer</p>
       <h1 id="name" data-name>Siddarth Srinivasan</h1>
@@ -31,32 +31,52 @@
       </div>
     </div>
   </section>
-  <section id="skills" class="section" aria-labelledby="skills-title">
-    <div class="section-heading" data-icon="layers"><h2 id="skills-title">Technical skills</h2></div>
-    <div id="skill-groups" class="skill-grid"></div>
+  <section id="skills" class="section skills-band" aria-labelledby="skills-title">
+    <div class="wrap">
+      <div class="section-heading" data-icon="layers"><h2 id="skills-title">Technical skills</h2></div>
+      <div id="skill-groups" class="skill-grid"></div>
+    </div>
   </section>
   <section id="work" class="section" aria-labelledby="work-title">
-    <div class="section-heading" data-icon="work"><h2 id="work-title">Projects</h2></div>
-    <div id="projects" class="projects"></div>
+    <div class="wrap">
+      <div class="section-heading" data-icon="work"><h2 id="work-title">Projects</h2></div>
+      <div id="projects" class="projects"></div>
+    </div>
   </section>
-  <section id="background" class="section" aria-labelledby="background-title">
-    <div class="section-heading" data-icon="work"><h2 id="background-title">Background</h2></div>
-    <div class="background-grid">
-      <div><h3>Experience</h3><div id="experience" class="experience-list"></div></div>
-      <div class="credentials">
-        <div><h3>Education</h3><div id="education"></div></div>
-        <div><h3>Certifications</h3><div id="certifications"></div></div>
-        <div><h3>Leadership</h3><div id="accomplishments"></div></div>
+  <section id="background" class="section background-band" aria-labelledby="background-title">
+    <div class="wrap">
+      <div class="section-heading" data-icon="work"><h2 id="background-title">Background</h2></div>
+      <div class="background-grid">
+        <div><h3>Experience</h3><div id="experience" class="experience-list"></div></div>
+        <div class="credentials">
+          <div><h3>Education</h3><div id="education"></div></div>
+          <div><h3>Certifications</h3><div id="certifications"></div></div>
+          <div>
+            <h3>Leadership</h3>
+            <div id="accomplishments"></div>
+            <figure class="leadership-photo">
+              <img src="images/leadership-program.jpg" alt="Siddarth with three fellow program members" width="960" height="1280" loading="lazy" decoding="async">
+              <figcaption>With members of Vanguard’s Technology Leadership Rotational Program</figcaption>
+            </figure>
+          </div>
+        </div>
       </div>
     </div>
   </section>
-  <section id="about" class="section about" aria-labelledby="about-title">
-    <div class="section-heading" data-icon="profile"><h2 id="about-title">About me</h2></div>
-    <div id="bio" class="about-content"></div>
+  <section id="about" class="section about-band" aria-labelledby="about-title">
+    <div class="wrap about-layout">
+      <div>
+        <div class="section-heading" data-icon="profile"><h2 id="about-title">About me</h2></div>
+        <div id="bio" class="about-content"></div>
+      </div>
+      <div id="about-photo" class="about-photo" hidden></div>
+    </div>
   </section>
-  <section id="contact" class="section about" aria-labelledby="contact-title" hidden>
-    <div class="section-heading" data-icon="mail"><h2 id="contact-title">Get in touch</h2></div>
-    <div id="contact-links" class="actions about-content"></div>
+  <section id="contact" class="section" aria-labelledby="contact-title" hidden>
+    <div class="wrap contact-layout">
+      <div class="section-heading" data-icon="mail"><h2 id="contact-title">Get in touch</h2></div>
+      <div id="contact-links" class="actions about-content"></div>
+    </div>
   </section>
 </main>
 <footer class="wrap footer"><span data-name>Siddarth Srinivasan</span><a href="#main">Back to top</a></footer>

@@ -3,6 +3,12 @@ const profile = {
   name: "Siddarth Srinivasan",
   intro: "Hi, welcome to my website! I build data systems that help investment teams work more efficiently, with experience ranging from real-time data pipelines and cloud resiliency to machine learning and anomaly detection. I enjoy solving complex problems, exploring new technologies, and continuously growing as an engineer.",
   photo: "./portrait.jpg",
+  aboutPhoto: {
+    src: "./images/siddarth-djing.jpg",
+    alt: "Siddarth DJing at a mixing console",
+    width: 853,
+    height: 1280,
+  },
   bio: `My name is Siddarth and I’m from the greater Philadelphia area. I started my career as a Database Administrator at Temple while earning my degree in Data Science. I graduated in 2023 and joined Vanguard as a Software Engineer in the Technology Leadership Rotational Program where I got experience in 3 different roles involving investment-related data systems.
 
 Outside of my professional experience, I am an aspiring coffee enthusiast, love to travel, and am a huge foodie. I also recently picked up DJing as a hobby!`,
@@ -46,6 +52,7 @@ Outside of my professional experience, I am an aspiring coffee enthusiast, love 
       title: "Real Time Investment Data Pipeline",
       context: "The Vanguard Group",
       featured: true,
+      image: { src: "./images/fiber-optic-detail.jpg", width: 1200, height: 800 },
       description: "Built and supported critical pipelines that deliver investment data to portfolio managers for trading decisions.",
       technologies: [
         "AWS Lambda", "Amazon SNS", "Amazon SQS", "Amazon S3", "AWS AppSync",

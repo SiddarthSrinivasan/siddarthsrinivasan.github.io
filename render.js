@@ -42,12 +42,28 @@ function renderList(items, className) {
   return list;
 }
 
+function portfolioImage({ src, alt = "", width, height }) {
+  const image = document.createElement("img");
+  image.loading = "lazy";
+  image.decoding = "async";
+  image.alt = alt;
+  image.setAttribute("width", width);
+  image.setAttribute("height", height);
+  image.src = src;
+  return image;
+}
+
 document.querySelectorAll("[data-name]").forEach((node) => {
   node.textContent = profile.name;
 });
 document.title = profile.name + " | Data Engineer";
 byId("intro").textContent = profile.intro;
 byId("bio").replaceChildren(...paragraphs(profile.bio.trim() || profile.about));
+if (profile.aboutPhoto) {
+  const frame = byId("about-photo");
+  frame.append(portfolioImage(profile.aboutPhoto));
+  frame.hidden = false;
+}
 const photo = byId("photo");
 photo.alt = "Portrait of " + profile.name;
 if (profile.photo) photo.src = profile.photo;
@@ -78,9 +94,10 @@ for (const skill of profile.skills) {
 for (const project of profile.projects) {
   const card = element("article", "", project.featured || project.stages ? "card featured" : "card");
   card.id = "project-" + project.id;
+  const content = element("div", "", "project-content");
   const heading = element("h3", project.title, "icon-heading");
   if (project.icon) heading.prepend(icon(project.icon));
-  card.append(heading, element("p", project.context, "case-context"), element("p", project.description));
+  content.append(heading, element("p", project.context, "case-context"), element("p", project.description));
   const stack = element("dl", "", "project-stack");
   const groups = [
     ["Tech Stack", project.technologies ?? project.stack?.["Tech stack"] ?? project.stack?.["AWS services"]],
@@ -99,7 +116,7 @@ for (const project of profile.projects) {
     group.append(element("dt", label), values);
     stack.append(group);
   }
-  card.append(stack);
+  content.append(stack);
   if (project.stages) {
     const stages = element("ol", "", "pipeline");
     for (const stage of project.stages) {
@@ -110,7 +127,7 @@ for (const project of profile.projects) {
       step.append(details);
       stages.append(step);
     }
-    card.append(stages);
+    content.append(stages);
   }
   if (project.caseStudy) {
     const details = element("details", "", "project-details");
@@ -128,12 +145,19 @@ for (const project of profile.projects) {
     }
     if (notes.childElementCount) {
       details.append(element("summary", "Case study details"), notes);
-      card.append(details);
+      content.append(details);
     }
   }
-  if (project.result) card.append(element("p", project.result, "result"));
+  if (project.result) content.append(element("p", project.result, "result"));
   const link = element("a", project.linkLabel || "View project");
-  if (setLink(link, project.url)) card.append(link);
+  if (setLink(link, project.url)) content.append(link);
+  card.append(content);
+  if (project.image) {
+    const visual = element("div", "", "project-visual");
+    visual.append(portfolioImage(project.image));
+    card.classList.add("has-visual");
+    card.append(visual);
+  }
   byId("projects").append(card);
 }
 
@@ -178,7 +202,7 @@ if ("IntersectionObserver" in window && window.matchMedia("(prefers-reduced-moti
   }, { rootMargin: "0px 0px -16px 0px" });
 
   const scrollItems = document.querySelectorAll(
-    ".section-heading, .skill-card, .projects > .card, .background-grid > div, .about-content",
+    ".section-heading, .skill-card, .projects > .card, .background-grid > div, .about-content, .about-photo",
   );
   for (const item of scrollItems) {
     if (!item.closest("[hidden]") && item.getBoundingClientRect().top >= window.innerHeight) {
