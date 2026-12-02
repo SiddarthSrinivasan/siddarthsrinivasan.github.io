@@ -1,0 +1,115 @@
+// Add your personal excerpt to bio. Blank lines create separate paragraphs.
+const profile = {
+  name: "Siddarth Srinivasan",
+  intro: "I build and support real-time investment data pipelines. My work also spans cloud recovery and applied machine learning.",
+  photo: "./headshot.jpg",
+  bio: "",
+  resume: "",
+  skills: [
+    {
+      title: "Data engineering",
+      icon: "flow",
+      description: "Streaming, transformation, and cross-cloud replication.",
+      technologies: ["Python", "SQL", "AWS Glue", "Amazon Kinesis", "Amazon SQS", "PySpark", "Apache Flink"],
+      projectId: "streaming",
+    },
+    {
+      title: "Cloud & reliability",
+      icon: "cloud",
+      description: "Recovery architecture, automation, and application observability.",
+      technologies: ["Amazon S3", "AWS Lambda", "Microsoft Azure", "Amazon CloudWatch", "OpenTelemetry", "Docker"],
+      projectId: "recovery",
+    },
+    {
+      title: "Machine learning & AI",
+      icon: "model",
+      description: "Retrieval-augmented generation and anomaly detection.",
+      technologies: ["Amazon SageMaker", "ChromaDB", "OpenAI", "pandas", "NumPy", "scikit-learn", "Matplotlib"],
+      projectId: "retrieval",
+    },
+    {
+      title: "Software & databases",
+      icon: "code",
+      description: "Web development, database administration, and scripting.",
+      technologies: ["JavaScript", "React", "Node.js", "Java", "C++", "Oracle", "Bash", "Git"],
+      projectId: "rideshare",
+    },
+  ],
+  // Optional caseStudy fields on each project: challenge, role, approach, outcome.
+  // Use plain text for each field. Separate paragraphs with blank lines.
+  projects: [
+    {
+      id: "streaming",
+      icon: "flow",
+      title: "Real Time Investment Data Pipeline",
+      context: "The Vanguard Group",
+      featured: true,
+      description: "Built and supported critical pipelines that deliver investment data to portfolio managers for trading decisions.",
+      technologies: [
+        "AWS Lambda", "Amazon SNS", "Amazon SQS", "Amazon S3", "AWS AppSync",
+        "Amazon Kinesis", "AWS Glue", "Amazon DynamoDB", "Amazon RDS", "Amazon CloudWatch",
+      ],
+      languages: ["Python", "JavaScript", "Go"],
+      dataTypes: ["Portfolio", "Benchmark", "Security", "Reference"],
+    },
+    {
+      id: "recovery",
+      icon: "cloud",
+      title: "Cyber Resiliency Initiative",
+      context: "The Vanguard Group",
+      description: "Engineered pipelines to replicate critical investment data across AWS and Microsoft Azure, so teams could still access it during a cyberattack or AWS outage.",
+      technologies: ["AWS Lambda", "Amazon Kinesis", "AWS Glue", "Amazon S3", "Microsoft Azure"],
+      languages: ["Python"],
+      dataTypes: ["Futures Baskets"],
+      result: "Led to 100% of business-critical data covered",
+    },
+    {
+      id: "retrieval",
+      icon: "model",
+      title: "RAG Chatbot",
+      context: "The Vanguard Group",
+      description: "Built a retrieval-augmented generation (RAG) chatbot that retrieves relevant document passages to ground its responses.",
+      technologies: ["Amazon SageMaker", "OpenAI embedding models", "OpenAI LLMs", "ChromaDB", "Amazon S3"],
+      languages: ["Python"],
+      result: "Over 99% response accuracy",
+    },
+    {
+      id: "anomaly",
+      icon: "chart",
+      title: "Data Anomaly Detection",
+      context: "The Vanguard Group",
+      description: "Explored random forest modeling to detect anomalies in investment holdings data.",
+      technologies: ["Amazon S3", "AWS Lambda", "Amazon SageMaker", "Random forest modeling"],
+      languages: ["Python"],
+      result: "700+ hours of manual work saved",
+    },
+    {
+      id: "rideshare",
+      icon: "code",
+      title: "Ride-Sharing Application",
+      context: "The Vanguard Group · Internship",
+      description: "Developed a ride-sharing web application with Amazon S3 integration.",
+      technologies: ["React", "Amazon S3", "HTML", "CSS"],
+      languages: ["Python", "JavaScript"],
+    },
+  ],
+  experience: [
+    { title: "The Vanguard Group", date: "Aug 2023 to present", description: "Built cloud data pipelines, applied machine learning to investment data, and developed an observability architecture using Lambda and OpenTelemetry." },
+    { title: "The Vanguard Group · Software Engineer Intern", date: "May to Jul 2022", description: "Automated two mainframe processes with UiPath, cutting processing time by 92% and saving 100+ hours annually." },
+    { title: "Temple University · Database Administrator", date: "Aug 2020 to May 2023", description: "Performed Oracle ETL and wrote Bash scripts for Apache Tomcat upgrades and production health checks." },
+  ],
+  accomplishments: [
+    "Mentored 50+ program peers and 75 interns on professional growth and collaboration.",
+  ],
+  certifications: [
+    "AWS Certified Cloud Practitioner",
+    "Site Reliability Engineering Level 1",
+  ],
+  education: [
+    { title: "Temple University", description: "B.S. in Data Science · Certificate in Management Information Systems · May 2023" },
+  ],
+  about: "My background includes database administration at Temple University and building data pipelines, cloud recovery systems, and applied AI projects at The Vanguard Group.",
+  contact: [
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/siddarth-g-srinivasan/" },
+  ],
+};
